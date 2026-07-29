@@ -4,9 +4,7 @@
  */
 
 // Use Render URL in production, and local proxy '/api' in development
-const API_BASE = import.meta.env.MODE === 'production' 
-  ? 'https://melostream-project1.onrender.com/api' 
-  : '/api';
+const API_BASE = '/api';
 
 /**
  * Custom error class for API failures
