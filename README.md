@@ -25,8 +25,6 @@ MeloStream is a full-stack, responsive music streaming web application that allo
 - **ImageKit:** High-performance cloud storage and CDN for hosting audio files.
 - **JWT (JSON Web Tokens):** For stateless, secure user authentication.
 
-## 🚀 Getting Started
-
 ### Prerequisites
 - Node.js (v16+)
 - MongoDB connection string
