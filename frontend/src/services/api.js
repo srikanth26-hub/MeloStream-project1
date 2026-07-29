@@ -3,7 +3,10 @@
  * All requests use credentials: "include" to ensure JWT cookies are passed correctly.
  */
 
-const API_BASE = '/api';
+// Use Render URL in production, and local proxy '/api' in development
+const API_BASE = import.meta.env.MODE === 'production' 
+  ? 'https://melostream-project1.onrender.com/api' 
+  : '/api';
 
 /**
  * Custom error class for API failures
