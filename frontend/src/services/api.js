@@ -53,6 +53,7 @@ export const authApi = {
   async register({ username, email, password, role }) {
     const response = await fetch(`${API_BASE}/auth/register`, {
       method: 'POST',
+      credentials: 'include',
       headers: {
         'Content-Type': 'application/json',
       },
@@ -75,6 +76,7 @@ export const authApi = {
 
     const response = await fetch(`${API_BASE}/auth/login`, {
       method: 'POST',
+      credentials: 'include',
       headers: {
         'Content-Type': 'application/json',
       },
@@ -89,6 +91,7 @@ export const authApi = {
   async logout() {
     const response = await fetch(`${API_BASE}/auth/logout`, {
       method: 'GET',
+      credentials: 'include',
     });
     return handleResponse(response);
   }
@@ -110,6 +113,7 @@ export const musicApi = {
 
     const response = await fetch(`${API_BASE}/music/upload`, {
       method: 'POST',
+      credentials: 'include',
       // Note: Do not set Content-Type header when sending FormData,
       // browser will set it automatically with boundary.
       body: formData,
@@ -125,6 +129,7 @@ export const musicApi = {
   async getAllMusic() {
     const response = await fetch(`${API_BASE}/music`, {
       method: 'GET',
+      credentials: 'include',
     });
     return handleResponse(response);
   },
@@ -137,6 +142,7 @@ export const musicApi = {
   async createAlbum(title, musics) {
     const response = await fetch(`${API_BASE}/music/create-album`, {
       method: 'POST',
+      credentials: 'include',
       headers: {
         'Content-Type': 'application/json',
       },
@@ -151,6 +157,7 @@ export const musicApi = {
   async getAllAlbums() {
     const response = await fetch(`${API_BASE}/music/get-albums`, {
       method: 'GET',
+      credentials: 'include',
     });
     return handleResponse(response);
   },
@@ -162,6 +169,7 @@ export const musicApi = {
   async getAlbumById(albumId) {
     const response = await fetch(`${API_BASE}/music/get-album/${albumId}`, {
       method: 'GET',
+      credentials: 'include',
     });
     return handleResponse(response);
   }
